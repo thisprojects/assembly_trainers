@@ -1,0 +1,13 @@
+.DS_Store
+node_modules/
+dist/
+coverage/
+coverage-e2e/
+playwright-report/
+test-results/
+__pycache__/
+
+# Python virtualenv
+venv/
+
+tools/cases.json

@@ -1,0 +1,6 @@
+[submodule "z80_trainer"]
+	path = z80_trainer
+	url = https://github.com/thisprojects/z80_interactive_trainer.git
+[submodule "gameboy_trainer"]
+	path = gameboy_trainer
+	url = https://github.com/thisprojects/gameboy_trainer.git
