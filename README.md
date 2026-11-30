@@ -1,6 +1,6 @@
 # Assembly Trainers
 
-One Vite + React app with a tile homepage that opens the Z80 trainer or the Game Boy trainer.
+One Vite + React app with a tile homepage that opens the Z80 trainer, the Game Boy trainer or the 6502 trainer.
 
 ## Run
 ```
@@ -18,9 +18,9 @@ npm run dev
 
 ## Layout
 - `src/trainers.js` lists the trainers; add a tile by adding an entry. Routes are hash-based: `#/z80`, `#/gameboy`.
-- `z80_trainer/`, `gameboy_trainer/`: **git submodules** (their own repos), imported straight from their `src/`. Each takes an optional `onHome` prop that shows a "← Home" button in its nav bar.
+- `z80_trainer/`, `gameboy_trainer/`: **git submodules** (their own repos), imported straight from their `src/`. `6502_trainer/` is a plain folder for now: it has no repo of its own yet, so it is not in `.gitmodules`. To make it a submodule, create its repo, push it, then `git submodule add <url> 6502_trainer`. Each takes an optional `onHome` prop that shows a "← Home" button in its nav bar.
 - `vite.config.js` dedupes React and CodeMirror to this project's single copy; `src/index.css` has `@source` lines so Tailwind scans the trainers' classes.
-- `e2e/z80/`, `e2e/gameboy/`: the trainers' end-to-end tests, run against the hub; `e2e/hub.spec.js`: homepage and navigation.
+- `e2e/z80/`, `e2e/gameboy/`, `e2e/6502/`: the trainers' end-to-end tests, run against the hub; `e2e/hub.spec.js`: homepage and navigation.
 - `book_reference/`: Z80 book reference material.
 
 ## Working with the submodules

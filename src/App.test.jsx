@@ -9,6 +9,7 @@ describe('hub', () => {
     render(<App />)
     expect(screen.getByRole('link', { name: /Z80 Trainer/ })).toHaveAttribute('href', '#/z80')
     expect(screen.getByRole('link', { name: /Game Boy Trainer/ })).toHaveAttribute('href', '#/gameboy')
+    expect(screen.getByRole('link', { name: /6502 Trainer/ })).toHaveAttribute('href', '#/6502')
   })
 
   it('opens a trainer and returns home', async () => {

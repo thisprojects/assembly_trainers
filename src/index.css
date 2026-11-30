@@ -6,3 +6,4 @@ body { margin: 0; background: #0f172a; color: #e2e8f0; }
 /* the trainer apps live in git submodules, so tell Tailwind to scan them too */
 @source "../z80_trainer/src";
 @source "../gameboy_trainer/src";
+@source "../6502_trainer/src";

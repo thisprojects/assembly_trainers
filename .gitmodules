@@ -4,3 +4,6 @@
 [submodule "gameboy_trainer"]
 	path = gameboy_trainer
 	url = https://github.com/thisprojects/gameboy_trainer.git
+[submodule "6502_trainer"]
+	path = 6502_trainer
+	url = https://github.com/thisprojects/c64_trainer.git

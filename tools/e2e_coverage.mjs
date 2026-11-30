@@ -59,9 +59,9 @@ for (const [name, flags] of covered) {
   const consumer = new SourceMapConsumer(JSON.parse(readFileSync(mapFile, 'utf8')))
   consumer.eachMapping((m) => {
     if (!m.source || m.originalLine == null) return
-    // the trainers are git submodules in this repo, so they report as z80_trainer/src/..., gameboy_trainer/src/...
+    // the trainers are git submodules in this repo, so they report as z80_trainer/src/..., gameboy_trainer/src/..., 6502_trainer/src/...
     const file = relative(root, resolve(assets, m.source))
-    if (!(file.startsWith('src/') || /^(z80|gameboy)_trainer\/src\//.test(file)) || /\.test\.jsx?$/.test(file) || /(^|\/)src\/test\//.test(file)) return
+    if (!(file.startsWith('src/') || /^(z80|gameboy|6502)_trainer\/src\//.test(file)) || /\.test\.jsx?$/.test(file) || /(^|\/)src\/test\//.test(file)) return
     const offset = lineStart[m.generatedLine - 1] + m.generatedColumn
     const perFile = lines.get(file) ?? new Map()
     lines.set(file, perFile)
@@ -100,7 +100,7 @@ console.log(`Excluding lesson/challenge text  ${String(logic.lines).padStart(6)}
 
 // the source files that never appear in the bundle at all (not loaded by the app, or removed by the build)
 const walk = (dir) => readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(join(dir, e.name)) : [join(dir, e.name)]))
-const missing = ['src', 'z80_trainer/src', 'gameboy_trainer/src']
+const missing = ['src', 'z80_trainer/src', 'gameboy_trainer/src', '6502_trainer/src']
   .flatMap((d) => walk(join(root, d)))
   .map((f) => relative(root, f))
   .filter((f) => /\.jsx?$/.test(f) && !/\.test\.jsx?$/.test(f) && !/(^|\/)src\/test\//.test(f) && !lines.has(f) && !f.endsWith('/data/solutions.js') && !/Schema\.js$/.test(f))

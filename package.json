@@ -14,7 +14,7 @@
     "lint": "eslint .",
     "e2e": "playwright test",
     "e2e:coverage": "node tools/e2e_coverage_run.mjs",
-    "test:trainers": "npm --prefix z80_trainer test && npm --prefix gameboy_trainer test"
+    "test:trainers": "npm --prefix z80_trainer test && npm --prefix gameboy_trainer test && npm --prefix 6502_trainer test"
   },
   "dependencies": {
     "@codemirror/language": "^6.13.1",

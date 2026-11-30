@@ -1,6 +1,7 @@
 const ACCENTS = {
   emerald: 'hover:border-emerald-400 focus-visible:border-emerald-400 text-emerald-400',
   lime: 'hover:border-lime-400 focus-visible:border-lime-400 text-lime-400',
+  sky: 'hover:border-sky-400 focus-visible:border-sky-400 text-sky-400',
 }
 
 export default function Home({ trainers }) {

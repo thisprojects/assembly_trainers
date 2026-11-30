@@ -3,7 +3,7 @@ import globals from 'globals'
 import reactHooks from 'eslint-plugin-react-hooks'
 
 export default [
-  { ignores: ['dist', 'coverage', 'node_modules', 'playwright-report', 'test-results', 'z80_trainer', 'gameboy_trainer', 'venv', 'book_reference'] },
+  { ignores: ['dist', 'coverage', 'node_modules', 'playwright-report', 'test-results', 'z80_trainer', 'gameboy_trainer', '6502_trainer', 'venv', 'book_reference'] },
   js.configs.recommended,
   {
     files: ['**/*.{js,jsx,mjs}'],

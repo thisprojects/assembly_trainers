@@ -6,9 +6,10 @@ test('the homepage shows a tile for each trainer', async ({ page }) => {
   await expect(page.getByRole('heading', { name: 'Assembly Trainers' })).toBeVisible()
   await expect(page.getByRole('link', { name: /Z80 Trainer/ })).toBeVisible()
   await expect(page.getByRole('link', { name: /Game Boy Trainer/ })).toBeVisible()
+  await expect(page.getByRole('link', { name: /6502 Trainer/ })).toBeVisible()
 })
 
-for (const [name, hash, tab] of [['Z80 Trainer', 'z80', 'Learn'], ['Game Boy Trainer', 'gameboy', 'Learn']]) {
+for (const [name, hash, tab] of [['Z80 Trainer', 'z80', 'Learn'], ['Game Boy Trainer', 'gameboy', 'Learn'], ['6502 Trainer', '6502', 'Learn']]) {
   test(`${name}: tile opens the app and Home returns to the tiles`, async ({ page }) => {
     await page.getByRole('link', { name: new RegExp(name) }).click()
     await expect(page).toHaveURL(new RegExp(`#/${hash}$`))
