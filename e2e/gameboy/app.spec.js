@@ -67,7 +67,7 @@ test.describe('lessons', () => {
     await expect(page.getByRole('button', { name: /Previous/ })).toBeDisabled()
     await page.getByRole('button', { name: /Next/ }).click()
     await expect(page.getByRole('heading', { level: 2, name: lessons[1].title })).toBeVisible()
-    await expect(editor(page)).toContainText('B already contains a value')
+    await expect(editor(page)).toContainText('B already holds a number')
     await page.getByRole('button', { name: /Previous/ }).click()
     await expect(page.getByRole('heading', { level: 2, name: lessons[0].title })).toBeVisible()
   })
