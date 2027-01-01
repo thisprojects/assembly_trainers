@@ -1,6 +1,8 @@
 # Plan: sync the 6502 and Game Boy courses to the Z80 course
 
-The Z80 trainer is the source of truth. Nothing in the other trainers has been changed yet.
+**Status: completed.** The lesson and challenge lists of both trainers have been synced. This plan is kept as a record of what was agreed, so the sections below are written as they were before the work started.
+
+The Z80 trainer is the source of truth.
 
 ## Agreed
 
